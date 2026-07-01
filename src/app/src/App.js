@@ -50,14 +50,14 @@ export function App() {
   return (
     <div className="App">
       <header className="App-header">
-        <h1>📝 TODO App</h1>
+        <h1>TODO App</h1>
       </header>
 
       <main className="App-main">
         <section className="todo-form-section">
-          <h2>Create a TODO</h2>
+          <h2>Create a ToDo</h2>
           <form onSubmit={handleSubmit} className="todo-form">
-            <label htmlFor="todo-input">TODO:</label>
+            <label htmlFor="todo-input">ToDo:</label>
             <input
               id="todo-input"
               type="text"
